@@ -1,0 +1,4 @@
+still-*.png
+tmp/
+transcripts.tar.gz
+__pycache__/
