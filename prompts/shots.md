@@ -32,18 +32,20 @@ logos, no real people.
 3. **The moth is born** (push-in). A teal crystal cracks open with golden
    light in the foreground and the star-moth emerges, circling her staff
    crystal while she watches from the front.
-4. **The star river** (pan). Vespera glides above a luminous river of stars
-   between floating crystal islands under emerald aurora ribbons, the moth
-   flying beside her with a sparkling trail.
-5. **The void storm** (push-in). Obsidian shards storm around her on a
-   cracked crystal plain; facing the camera she raises her staff as the
-   moth bursts into a dome of golden light that shatters the shards.
+4. **The planet flight** (pan). Vespera flies through a nebula sea toward
+   a huge ringed planet, cloak streaming, the star-moth large beside her
+   leaving a sparkling trail above floating crystal islands.
+5. **The eclipse storm** (push-in). Full-body on a cracked crystal plain
+   under a dark eclipse ring and red-violet storm sky; facing the camera
+   she raises her staff as the moth, wings spanning the frame, bursts
+   into a dome of golden sigil light that shatters the obsidian shards.
 6. **The planting** (pull-back). She kneels and plants her staff into the
    cracked plain; rings of teal light ripple out and crystal flowers begin
    to bloom around her.
-7. **The blooming** (pan). The plain in full emerald-gold bloom under an
-   aurora sigil sky; Vespera stands in the middle distance, the moth
-   spiralling up a column of light.
+7. **The blooming** (pan). Full-body three-quarter view: Vespera stands
+   over the plain in full bloom, a river of light winding to a ringed
+   planet at dawn under an aurora sigil sky, the moth spiralling up a
+   column of light beside her.
 8. **The return** (push-in). Dawn three-quarter close-up: the moth rests
    on her shoulder, her completed sigil halo turns behind her head, pink
    and gold nebula dawn over the bloomed plain.

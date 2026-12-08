@@ -4,6 +4,11 @@
 Copies the judged keyframe sheet (keyframes.jpg, eight stills extracted
 from video.mp4 by the competition's exact ffmpeg commands) to the output
 entry path and prints that path.
+
+The sheet is the whole judged artifact: the house judge sees these eight
+stills (mask awakening, sigil island, moth birth, planet flight, eclipse
+storm, staff planting, blooming plain, dawn return) and nothing else, so
+the copy must stay byte-identical to the sheet the kit commands produced.
 """
 import os
 import shutil
