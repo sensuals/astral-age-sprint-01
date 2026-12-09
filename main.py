@@ -6,9 +6,15 @@ from video.mp4 by the competition's exact ffmpeg commands) to the output
 entry path and prints that path.
 
 The sheet is the whole judged artifact: the house judge sees these eight
-stills (mask awakening, sigil island, moth birth, planet flight, eclipse
-storm, staff planting, blooming plain, dawn return) and nothing else, so
-the copy must stay byte-identical to the sheet the kit commands produced.
+stills and nothing else, so the copy must stay byte-identical to the
+sheet the kit commands produced. In time order: (1) the chrome mask
+wakes with star eyes, (2) Vespera lifts the mask and reveals her face,
+(3) the star-moth is born from the crystal, (4) she rides a chrome
+star-sled over the neon grid toward the crystal cathedral, (5) the
+eclipse stag looms and the moth shields her, (6) the moth becomes a
+winged sprite at the aurora pool, (7) the moth bursts into a golden
+phoenix over the blooming plain, (8) at dawn she holds the mask, the
+sprite on her shoulder.
 """
 import os
 import shutil
